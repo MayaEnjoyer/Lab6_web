@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #f4f7fb;
+    --surface: #ffffff;
+    --surface-alt: #f8fafc;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #d6dbe3;
+    --accent: #2563eb;
+    --accent-dark: #1d4ed8;
+    --shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    --radius: 18px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #eef4ff 0%, #f8fbff 100%);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 32px 16px;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: var(--shadow);
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 900px;
+    font-size: 1.05rem;
+    opacity: 0.96;
+}
+
+.card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(214, 219, 227, 0.7);
+}
+
+.card h2 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.section-description {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    background-color: var(--surface);
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: var(--accent-dark);
+    margin-bottom: 12px;
+    padding: 6px 0;
+}
+
+th,
+td {
+    border: 1px solid var(--border);
+    padding: 12px 14px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+thead th {
+    background-color: #eaf1ff;
+    color: #0f172a;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--surface-alt);
+}
+
+tbody tr:hover {
+    background-color: #eef4ff;
+    transition: 0.2s ease-in-out;
+}
+
+tfoot td {
+    background-color: #eff6ff;
+    font-weight: bold;
+}
+
+.notes ul {
+    padding-left: 22px;
+}
+
+.notes li {
+    margin-bottom: 10px;
+}
+
+code {
+    background: #eef2ff;
+    color: #312e81;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .hero {
+        padding: 24px;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card h2 {
+        font-size: 1.35rem;
+    }
+}
